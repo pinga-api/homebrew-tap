@@ -1,30 +1,30 @@
-# Gerado por scripts/homebrew-formula.ts no release v0.2.2 de pinga-api/pinga-cli.
+# Gerado por scripts/homebrew-formula.ts no release v0.3.0 de pinga-api/pinga-cli.
 # Não edite à mão: o próximo release sobrescreve.
 class Pinga < Formula
   desc "Envio de email transacional pela API da Pinga, no terminal"
   homepage "https://docs.pinga.api.br/cli"
-  version "0.2.2"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.2.2/pinga-v0.2.2-darwin-arm64.tar.gz"
-      sha256 "a73c691bd7475d4ce84a2aa987bdaeacce89b5fff2d08046c50139c04ab3267c"
+      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.3.0/pinga-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "4691f64c615a9d9439378756301c6b73340d5db4992e412a503ee941c58eda89"
     end
     on_intel do
-      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.2.2/pinga-v0.2.2-darwin-x64.tar.gz"
-      sha256 "bc0f0d96f0c24a2e2b32da7c9de6e68b50545441ecb6221e2a18181de94d8536"
+      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.3.0/pinga-v0.3.0-darwin-x64.tar.gz"
+      sha256 "e7e3f07cec6a668c284812e7425997b28191c3c57bd6650aebdc03bf80cd80e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.2.2/pinga-v0.2.2-linux-arm64.tar.gz"
-      sha256 "cb7a64feb1cf3865b8b7fa4108d748b236b42e3de6e849fdb7797b650d842a02"
+      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.3.0/pinga-v0.3.0-linux-arm64.tar.gz"
+      sha256 "e080772bd3c182d9a3d60c322dd97a8a05f7bbfbcb29dbd6781059d9d33d3a4e"
     end
     on_intel do
-      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.2.2/pinga-v0.2.2-linux-x64.tar.gz"
-      sha256 "8c30a9c22f1313fff934234aba23a393aa60343318acbfb32076021b4ce22886"
+      url "https://github.com/pinga-api/pinga-cli/releases/download/v0.3.0/pinga-v0.3.0-linux-x64.tar.gz"
+      sha256 "f113ae3178654b04eaeb2a9bec45a08cbf30d44aadcefa248b14209f2cf226b6"
     end
   end
 
